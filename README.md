@@ -24,6 +24,10 @@ L'application se compose de :
 4. Une zone de prévisualisation d'image.
 5. Trois boutons d'action (Thread, AsyncTask, Toast).
 
+
+https://github.com/user-attachments/assets/8ab75dc7-22fc-43d2-a82f-a39d636bae5e
+
+
 ## 📝 Installation
 
 1. Cloner le dépôt :
